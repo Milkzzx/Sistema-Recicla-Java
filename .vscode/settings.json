@@ -1,0 +1,9 @@
+{
+    "java.project.sourcePaths": [
+        ".",
+        "projeto-recicla-bd-main"
+    ],
+    "java.project.referencedLibraries": [
+        "c:\\Users\\celso\\OneDrive\\Área de Trabalho\\projeto-recicla-bd-main\\projeto-recicla-bd-main\\lib\\mysql-connector-j-9.4.0.jar"
+    ]
+}
